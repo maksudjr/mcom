@@ -1,0 +1,9 @@
+{
+  "name": "মাকসুদ কম্পিউটার্স",
+  "short_name": "মাকসুদ",
+  "description": "রশিদ প্রস্তুতকারক এবং ইনভেন্টরি ম্যানেজমেন্ট",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000"
+}
